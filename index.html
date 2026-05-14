@@ -1,0 +1,1021 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Call Youth Conference 2026 · Jeffreys Bay</title>
+
+  <!-- Adobe Fonts – Atyp BL Display -->
+  <link rel="stylesheet" href="https://use.typekit.net/zsg7wek.css" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Tailwind CDN (Play/JIT) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            green: '#0ff477',
+            dark:  '#0a0a0a',
+          },
+          fontFamily: {
+            display: ['"atyp-bl-display"', 'sans-serif'],
+          },
+        },
+      },
+    }
+  </script>
+
+  <style>
+    body { font-family: 'atyp-bl-display', sans-serif; }
+
+    /* FAQ accordion */
+    .faq-body { display: none; }
+    .faq-item.is-open .faq-body { display: block; }
+    .faq-item.is-open .faq-circle {
+      background: #0a0a0a;
+      border-color: #0a0a0a;
+    }
+    .faq-item.is-open .faq-icon {
+      color: #0ff477;
+      transform: rotate(45deg);
+    }
+    .faq-icon { transition: transform 0.25s ease; }
+  </style>
+</head>
+<body class="bg-[#0a0a0a] text-white antialiased">
+
+  <!-- ===================== HEADER ===================== -->
+  <header id="top" class="sticky top-0 z-50 bg-[#0a0a0a]/95 backdrop-blur-sm border-b border-white/[0.06]">
+    <div class="max-w-[1400px] mx-auto px-5 md:px-10 h-[84px] flex items-center justify-between gap-4 md:gap-8">
+
+      <!-- Left: Logo + tagline -->
+      <a href="#top" class="flex items-center shrink-0">
+        <img src="img/tcyc-logo.svg" alt="The Call Youth Conference"
+             class="h-[40px] sm:h-[48px] md:h-[56px] w-auto" />
+        <div class="ml-3 pl-3 border-l border-white/[0.12] text-[10px] leading-[1.55] tracking-[0.12em] uppercase text-[#555] hidden sm:block">
+          <div>2026</div>
+          <div class="text-[#0ff477]">Jeffreys Bay</div>
+        </div>
+      </a>
+
+      <!-- Right: Nav + register -->
+      <nav class="flex items-center gap-5 md:gap-7">
+        <a href="#about"    class="text-[13px] text-white/70 hover:text-white transition-colors tracking-wide hidden md:block">About</a>
+        <a href="#speakers" class="text-[13px] text-white/70 hover:text-white transition-colors tracking-wide hidden md:block">Speakers</a>
+        <a href="#program"  class="text-[13px] text-white/70 hover:text-white transition-colors tracking-wide hidden md:block">Program</a>
+        <a href="#faq"      class="text-[13px] text-white/70 hover:text-white transition-colors tracking-wide hidden md:block">FAQ</a>
+        <a href="#merch"    class="text-[13px] text-white/70 hover:text-white transition-colors tracking-wide hidden md:block">Merch</a>
+
+        <a href="#register"
+           class="flex items-center gap-2 bg-[#0ff477] text-[#0a0a0a] text-[12px] font-semibold tracking-wide px-4 md:px-5 py-[10px] rounded hover:bg-[#00e06a] active:scale-[0.98] transition-all shrink-0">
+          Register
+          <i class="fa-solid fa-arrow-right text-[11px]"></i>
+        </a>
+      </nav>
+
+    </div>
+  </header>
+  <!-- =================== /HEADER =================== -->
+
+
+  <!-- ===================== HERO ===================== -->
+  <section id="hero" class="relative flex flex-col"
+           style="min-height: calc(100vh - 84px); background-image: url('img/background.jpg'); background-size: cover; background-position: center top;">
+
+    <!-- Dark gradient overlays -->
+    <div class="absolute inset-0 bg-gradient-to-r from-[#0a0a0a]/90 via-[#0a0a0a]/65 to-[#0a0a0a]/30 pointer-events-none"></div>
+    <div class="absolute inset-x-0 bottom-0 h-48 bg-gradient-to-t from-[#0a0a0a] to-transparent pointer-events-none"></div>
+
+    <!-- Content -->
+    <div class="relative flex-1 max-w-[1400px] mx-auto px-5 md:px-10 w-full flex flex-col justify-center pt-16 md:pt-24 pb-28 md:pb-36">
+
+      <!-- Date pill -->
+      <div class="inline-flex items-center gap-2 bg-[#0ff477]/10 border border-[#0ff477]/30 rounded-full px-4 py-1.5 mb-7 w-fit">
+        <span class="w-1.5 h-1.5 rounded-full bg-[#0ff477] shadow-[0_0_8px_#0ff477] shrink-0"></span>
+        <span class="text-[11px] text-[#0ff477] tracking-[0.13em] font-medium">3–5 JULY 2026 · JEFFREYS BAY</span>
+      </div>
+
+      <!-- Headline -->
+      <h1 class="font-bold text-white leading-[0.96] tracking-[-0.035em] mb-6 md:mb-7"
+          style="font-size: clamp(34px, 5.5vw, 66px); max-width: 640px;">
+        A generation marked<br/>
+        by His <em style="font-family: Georgia,'Times New Roman',serif; font-style: italic; color: #0ff477; font-weight: 400;">Presence</em>.<br/>
+        Sent in His <em style="font-family: Georgia,'Times New Roman',serif; font-style: italic; color: #0ff477; font-weight: 400;">Power</em>.
+      </h1>
+
+      <!-- Body copy -->
+      <p class="text-[14px] md:text-[15px] text-white/70 leading-[1.7] mb-8 font-light" style="max-width: 460px;">
+        In a world full of noise and distractions, God is speaking. The Call is a gathering of high schoolers in passionate pursuit of Jesus — hungry to encounter Him, hear His voice, and be awakened to the reality of His Kingdom.
+      </p>
+
+      <!-- CTAs -->
+      <div class="flex flex-col sm:flex-row items-start sm:items-center gap-3">
+        <a href="#register"
+           class="inline-flex items-center gap-2.5 bg-[#0ff477] text-[#0a0a0a] text-[13px] font-semibold px-6 py-3.5 rounded-md shadow-[0_0_28px_rgba(15,244,119,0.28)] hover:bg-[#00e06a] active:scale-[0.98] transition-all">
+          Answer the call
+          <i class="fa-solid fa-arrow-right text-[11px]"></i>
+        </a>
+        <a href="#recap"
+           class="inline-flex items-center gap-2.5 border border-white/25 text-white text-[13px] px-6 py-3.5 rounded-md hover:border-white/50 hover:bg-white/5 transition-all">
+          <i class="fa-solid fa-circle-play text-[13px] text-white/70"></i>
+          Watch 2025 recap
+        </a>
+      </div>
+
+      <!-- Scroll indicator (hidden on small screens where it overlaps content) -->
+      <div class="absolute bottom-8 left-5 md:left-10 hidden sm:flex items-center gap-3">
+        <div class="w-6 h-9 border border-white/25 rounded-full flex justify-center pt-[6px] shrink-0">
+          <div class="w-0.5 h-1.5 bg-[#0ff477] rounded-full animate-bounce"></div>
+        </div>
+        <span class="text-[10px] text-white/40 tracking-[0.15em] uppercase">Scroll to explore</span>
+      </div>
+
+    </div>
+  </section>
+  <!-- =================== /HERO =================== -->
+
+
+  <!-- ===================== INFO STRIP ===================== -->
+  <div class="bg-[#0ff477]">
+    <div class="max-w-[1400px] mx-auto px-5 md:px-10 py-5 md:py-6">
+
+      <!-- Mobile: 2×2 grid; md+: single row -->
+      <div class="grid grid-cols-2 gap-y-5 gap-x-4 md:flex md:items-center md:gap-0">
+
+        <div class="md:flex-1">
+          <div class="text-[9px] text-[#0a3a18] tracking-[0.15em] font-semibold mb-1">DATES</div>
+          <div class="text-[17px] md:text-[18px] font-medium text-[#0a0a0a] tracking-tight">3–5 July '26</div>
+        </div>
+
+        <div class="md:flex-1 md:border-l md:border-black/15 md:pl-7">
+          <div class="text-[9px] text-[#0a3a18] tracking-[0.15em] font-semibold mb-1">LOCATION</div>
+          <div class="text-[17px] md:text-[18px] font-medium text-[#0a0a0a] tracking-tight">Jeffreys Bay</div>
+        </div>
+
+        <div class="md:flex-1 md:border-l md:border-black/15 md:pl-7">
+          <div class="text-[9px] text-[#0a3a18] tracking-[0.15em] font-semibold mb-1">FOR</div>
+          <div class="text-[17px] md:text-[18px] font-medium text-[#0a0a0a] tracking-tight">Grades 8–12</div>
+        </div>
+
+        <div class="md:flex-1 md:border-l md:border-black/15 md:pl-7">
+          <div class="text-[9px] text-[#0a3a18] tracking-[0.15em] font-semibold mb-1">DOORS</div>
+          <div class="text-[17px] md:text-[18px] font-medium text-[#0a0a0a] tracking-tight">Fri 16:30</div>
+        </div>
+
+        <!-- Button: full-width on mobile, inline on md+ -->
+        <a href="#register"
+           class="col-span-2 md:col-span-1 md:ml-6 flex items-center justify-center gap-2 bg-[#0a0a0a] text-[#0ff477] text-[12px] font-semibold tracking-wide px-5 py-[10px] rounded hover:bg-[#111] active:scale-[0.98] transition-all md:shrink-0 md:w-auto">
+          Register now
+          <i class="fa-solid fa-arrow-right text-[11px]"></i>
+        </a>
+
+      </div>
+    </div>
+  </div>
+  <!-- =================== /INFO STRIP =================== -->
+
+
+  <!-- ===================== WHAT TO EXPECT ===================== -->
+  <section id="about" class="bg-[#f5f2eb] py-24 md:py-32 overflow-hidden">
+    <div class="max-w-[1400px] mx-auto px-5 md:px-10">
+
+      <!-- Section header -->
+      <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-8 mb-14 md:mb-16">
+        <div class="max-w-xl">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-6 h-px bg-[#0a0a0a]"></div>
+            <span class="text-[11px] text-[#5a5a5a] tracking-[0.18em] uppercase">What to Expect</span>
+          </div>
+          <h2 class="font-bold text-[#0a0a0a] leading-[0.97] tracking-[-0.03em] mb-5"
+              style="font-size: clamp(32px, 4vw, 52px);">
+            Three days of <em style="font-family: Georgia,'Times New Roman',serif; font-style: italic; font-weight: 400;">worship</em>,<br/>
+            teaching &amp; intentional<br/>
+            <em style="font-family: Georgia,'Times New Roman',serif; font-style: italic; font-weight: 400;">moments</em>.
+          </h2>
+          <p class="text-[14px] md:text-[15px] text-[#444] leading-[1.7] max-w-[460px]">
+            Designed to create space for God to speak, hearts to respond, and lives to be changed as we step out of the noise and into His presence.
+          </p>
+        </div>
+
+        <a href="#register"
+           class="inline-flex items-center gap-2 text-[#0a0a0a] text-[13px] font-semibold border-b border-[#0a0a0a] pb-1 hover:text-[#0ff477] hover:border-[#0ff477] transition-colors self-start md:self-auto shrink-0">
+          Read our story
+          <i class="fa-solid fa-arrow-right text-[11px]"></i>
+        </a>
+      </div>
+
+      <!-- Image cards grid -->
+      <!-- To use real images: replace the inline background-image url on each card -->
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 md:gap-5">
+
+        <!-- Card 1 — Worship & Encounter -->
+        <div class="relative rounded-xl overflow-hidden group"
+             style="aspect-ratio: 3/4; background-image: url('img/worship.jpg'); background-size: cover; background-position: center;">
+          <!-- Placeholder gradient shown when image is missing -->
+          <div class="absolute inset-0 bg-gradient-to-br from-[#1a2e22] to-[#0a0a0a]"></div>
+          <!-- Image overlay -->
+          <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-black/10 group-hover:from-black/95 transition-all duration-500"></div>
+          <!-- Top row -->
+          <div class="absolute top-5 inset-x-5 flex items-start justify-between">
+            <div class="w-9 h-9 rounded-lg bg-black/50 backdrop-blur-sm border border-white/10 flex items-center justify-center">
+              <i class="fa-solid fa-music text-[#0ff477] text-[15px]"></i>
+            </div>
+            <span class="text-[10px] text-white/40 tracking-[0.1em] font-medium">01</span>
+          </div>
+          <!-- Bottom content -->
+          <div class="absolute bottom-0 inset-x-0 p-5">
+            <h3 class="text-[18px] font-semibold text-white tracking-tight leading-snug mb-1.5">Worship &amp; Encounter</h3>
+            <p class="text-[12px] text-white/60 leading-[1.55]">Extended times of worship in His presence.</p>
+          </div>
+        </div>
+
+        <!-- Card 2 — Bold Preaching (offset down on lg) -->
+        <div class="relative rounded-xl overflow-hidden group lg:mt-10"
+             style="aspect-ratio: 3/4; background-image: url('img/preaching.jpg'); background-size: cover; background-position: center;">
+          <div class="absolute inset-0 bg-gradient-to-br from-[#1a1a2e] to-[#0a0a0a]"></div>
+          <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-black/10 group-hover:from-black/95 transition-all duration-500"></div>
+          <div class="absolute top-5 inset-x-5 flex items-start justify-between">
+            <div class="w-9 h-9 rounded-lg bg-[#0ff477]/20 backdrop-blur-sm border border-[#0ff477]/30 flex items-center justify-center">
+              <i class="fa-solid fa-microphone text-[#0ff477] text-[15px]"></i>
+            </div>
+            <span class="text-[10px] text-white/40 tracking-[0.1em] font-medium">02</span>
+          </div>
+          <div class="absolute bottom-0 inset-x-0 p-5">
+            <h3 class="text-[18px] font-semibold text-white tracking-tight leading-snug mb-1.5">Bold Preaching</h3>
+            <p class="text-[12px] text-white/60 leading-[1.55]">Spirit-filled teaching, panels and group activations.</p>
+          </div>
+        </div>
+
+        <!-- Card 3 — Find Your Tribe -->
+        <div class="relative rounded-xl overflow-hidden group"
+             style="aspect-ratio: 3/4; background-image: url('img/tribe.jpg'); background-size: cover; background-position: center;">
+          <div class="absolute inset-0 bg-gradient-to-br from-[#0f2a1a] to-[#0a0a0a]"></div>
+          <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-black/10 group-hover:from-black/95 transition-all duration-500"></div>
+          <div class="absolute top-5 inset-x-5 flex items-start justify-between">
+            <div class="w-9 h-9 rounded-lg bg-black/50 backdrop-blur-sm border border-white/10 flex items-center justify-center">
+              <i class="fa-solid fa-people-group text-[#0ff477] text-[15px]"></i>
+            </div>
+            <span class="text-[10px] text-white/40 tracking-[0.1em] font-medium">03</span>
+          </div>
+          <div class="absolute bottom-0 inset-x-0 p-5">
+            <h3 class="text-[18px] font-semibold text-white tracking-tight leading-snug mb-1.5">Find Your Tribe</h3>
+            <p class="text-[12px] text-white/60 leading-[1.55]">Chill zones, food trucks, real connection.</p>
+          </div>
+        </div>
+
+        <!-- Card 4 — Respond & Be Sent (offset down on lg) -->
+        <div class="relative rounded-xl overflow-hidden group lg:mt-10"
+             style="aspect-ratio: 3/4; background-image: url('img/sent.jpg'); background-size: cover; background-position: center;">
+          <div class="absolute inset-0 bg-gradient-to-br from-[#2a1a0a] to-[#0a0a0a]"></div>
+          <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-black/10 group-hover:from-black/95 transition-all duration-500"></div>
+          <div class="absolute top-5 inset-x-5 flex items-start justify-between">
+            <div class="w-9 h-9 rounded-lg bg-[#0ff477]/20 backdrop-blur-sm border border-[#0ff477]/30 flex items-center justify-center">
+              <i class="fa-solid fa-fire text-[#0ff477] text-[15px]"></i>
+            </div>
+            <span class="text-[10px] text-white/40 tracking-[0.1em] font-medium">04</span>
+          </div>
+          <div class="absolute bottom-0 inset-x-0 p-5">
+            <h3 class="text-[18px] font-semibold text-white tracking-tight leading-snug mb-1.5">Respond &amp; Be Sent</h3>
+            <p class="text-[12px] text-white/60 leading-[1.55]">Faith, surrender, and courage to go.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <!-- =================== /WHAT TO EXPECT =================== -->
+
+
+  <!-- ===================== SCRIPTURE ===================== -->
+  <section id="scripture" class="relative bg-[#051f12] py-28 md:py-40 overflow-hidden text-center">
+
+    <!-- Watermark letters -->
+    <div class="absolute inset-0 flex items-center justify-between pointer-events-none select-none" aria-hidden="true">
+      <span class="text-[#0a2e18] font-bold leading-none tracking-tighter"
+            style="font-size: clamp(180px, 28vw, 380px); line-height: 0.8; margin-left: -2%;">TC</span>
+      <span class="text-[#0a2e18] font-bold leading-none tracking-tighter"
+            style="font-size: clamp(180px, 28vw, 380px); line-height: 0.8; margin-right: -2%;">YC</span>
+    </div>
+
+    <!-- Content -->
+    <div class="relative max-w-3xl mx-auto px-5 md:px-10">
+
+      <!-- Eyebrow -->
+      <div class="inline-block mb-8 md:mb-10">
+        <em class="text-[#0ff477] text-[22px] md:text-[28px]"
+           style="font-family: Georgia,'Times New Roman',serif; font-style: italic;">Hear His Voice</em>
+      </div>
+
+      <!-- Quote -->
+      <blockquote class="text-white font-light leading-[1.45] mb-8 md:mb-10"
+                  style="font-family: Georgia,'Times New Roman',serif; font-style: italic; font-size: clamp(20px, 3vw, 30px);">
+        "The Lord came and stood there, calling as at the other times, 'Samuel! Samuel!' And Samuel said, 'Speak, for your servant is listening.'"
+      </blockquote>
+
+      <!-- Reference pill -->
+      <div class="inline-flex items-center gap-3 border border-[#0ff477]/35 rounded-full px-5 py-2">
+        <span class="w-1 h-1 rounded-full bg-[#0ff477] shrink-0"></span>
+        <span class="text-[11px] text-[#0ff477] tracking-[0.18em] font-semibold">1 SAMUEL 3:10</span>
+      </div>
+
+    </div>
+  </section>
+  <!-- =================== /SCRIPTURE =================== -->
+
+
+  <!-- ===================== SPEAKERS ===================== -->
+  <section id="speakers" class="bg-[#f5f2eb] py-24 md:py-32">
+    <div class="max-w-[1400px] mx-auto px-5 md:px-10">
+
+      <!-- Section header -->
+      <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-6 mb-12 md:mb-14">
+        <div>
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-6 h-px bg-[#0a0a0a]"></div>
+            <span class="text-[11px] text-[#5a5a5a] tracking-[0.18em] uppercase">Guest Speakers</span>
+          </div>
+          <h2 class="font-bold text-[#0a0a0a] leading-[0.97] tracking-[-0.03em]"
+              style="font-size: clamp(32px, 4vw, 52px);">
+            Voices for a <em style="font-family: Georgia,'Times New Roman',serif; font-style: italic; font-weight: 400;">generation</em>.
+          </h2>
+        </div>
+
+        <!-- Prev / next arrows -->
+        <div class="flex gap-2 shrink-0">
+          <button aria-label="Previous speaker"
+                  class="w-10 h-10 rounded-full border border-black/15 flex items-center justify-center text-black/40 hover:border-black/40 hover:text-black transition-all">
+            <i class="fa-solid fa-arrow-left text-[12px]"></i>
+          </button>
+          <button aria-label="Next speaker"
+                  class="w-10 h-10 rounded-full bg-[#0a0a0a] flex items-center justify-center text-white hover:bg-[#0ff477] hover:text-[#0a0a0a] transition-all">
+            <i class="fa-solid fa-arrow-right text-[12px]"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Cards grid -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-5 items-start">
+
+        <!-- ── Card 1: Julian Adams (featured) ── -->
+        <div class="relative rounded-xl overflow-hidden group"
+             style="aspect-ratio: 3/4; background-image: url('img/speaker-julian.jpg'); background-size: cover; background-position: center top;">
+          <!-- Placeholder gradient -->
+          <div class="absolute inset-0 bg-gradient-to-br from-[#2a1a0f] via-[#1a1008] to-[#0a0a0a]"></div>
+          <!-- Overlay -->
+          <div class="absolute inset-0 bg-gradient-to-t from-black/95 via-black/30 to-black/5 group-hover:from-black/[0.98] transition-all duration-500"></div>
+
+          <!-- Featured badge -->
+          <div class="absolute top-4 left-4 bg-[#0ff477] text-[#0a0a0a] text-[10px] font-bold tracking-[0.1em] px-3 py-1.5 rounded-sm">
+            FEATURED
+          </div>
+
+          <!-- Bottom content -->
+          <div class="absolute bottom-0 inset-x-0 p-6">
+            <div class="text-[10px] text-[#0ff477] tracking-[0.12em] font-medium mb-2 uppercase">Prophetic Voice · Boston, USA</div>
+            <h3 class="text-[26px] md:text-[28px] font-bold text-white tracking-tight leading-none mb-3">Julian Adams</h3>
+            <p class="text-[12px] text-white/55 leading-[1.55]">
+              Director of Frequentsee · founding pastor of The Table Boston · author and revelatory teacher.
+            </p>
+          </div>
+        </div>
+
+        <!-- ── Card 2: Juhan Pratt ── -->
+        <div class="relative rounded-xl overflow-hidden group"
+             style="aspect-ratio: 3/4; background-image: url('img/speaker-juhan.jpg'); background-size: cover; background-position: center top;">
+          <div class="absolute inset-0 bg-gradient-to-br from-[#0f1f2a] to-[#0a0a0a]"></div>
+          <div class="absolute inset-0 bg-gradient-to-t from-black/95 via-black/30 to-black/5 group-hover:from-black/[0.98] transition-all duration-500"></div>
+
+          <div class="absolute top-4 left-4 text-[10px] text-white/30 tracking-[0.1em] font-medium">02</div>
+
+          <div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+            <i class="fa-regular fa-user text-[#0ff477]/10 text-[80px]"></i>
+          </div>
+
+          <div class="absolute bottom-0 inset-x-0 p-6">
+            <div class="text-[10px] text-[#0ff477] tracking-[0.12em] font-medium mb-2 uppercase">Speaker</div>
+            <h3 class="text-[26px] md:text-[28px] font-bold text-white tracking-tight leading-none mb-3">Juhan Pratt</h3>
+            <p class="text-[12px] text-white/50 leading-[1.55]">Bio coming soon.</p>
+          </div>
+        </div>
+
+        <!-- ── Card 3: Sino Mhikze ── -->
+        <div class="relative rounded-xl overflow-hidden group"
+             style="aspect-ratio: 3/4; background-image: url('img/speaker-sino.jpg'); background-size: cover; background-position: center top;">
+          <div class="absolute inset-0 bg-gradient-to-br from-[#1a0f2a] to-[#0a0a0a]"></div>
+          <div class="absolute inset-0 bg-gradient-to-t from-black/95 via-black/30 to-black/5 group-hover:from-black/[0.98] transition-all duration-500"></div>
+
+          <div class="absolute top-4 left-4 text-[10px] text-white/30 tracking-[0.1em] font-medium">03</div>
+
+          <div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+            <i class="fa-regular fa-user text-[#0ff477]/10 text-[80px]"></i>
+          </div>
+
+          <div class="absolute bottom-0 inset-x-0 p-6">
+            <div class="text-[10px] text-[#0ff477] tracking-[0.12em] font-medium mb-2 uppercase">Speaker</div>
+            <h3 class="text-[26px] md:text-[28px] font-bold text-white tracking-tight leading-none mb-3">Sino Mhikze</h3>
+            <p class="text-[12px] text-white/50 leading-[1.55]">Bio coming soon.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <!-- =================== /SPEAKERS =================== -->
+
+
+  <!-- ===================== PROGRAM ===================== -->
+  <section id="program" class="bg-[#0a0a0a] py-24 md:py-32">
+    <div class="max-w-[1400px] mx-auto px-5 md:px-10">
+
+      <!-- Section header -->
+      <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4 mb-12 md:mb-14">
+        <div>
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-6 h-px bg-[#0ff477]"></div>
+            <span class="text-[11px] text-[#0ff477] tracking-[0.18em] uppercase">Program</span>
+          </div>
+          <h2 class="font-bold text-white leading-[0.97] tracking-[-0.03em]"
+              style="font-size: clamp(32px, 4vw, 52px);">
+            Three days. <em style="font-family: Georgia,'Times New Roman',serif; font-style: italic; color: #0ff477; font-weight: 400;">One calling.</em>
+          </h2>
+        </div>
+        <p class="text-[12px] text-[#666] max-w-[260px] leading-[1.6] sm:text-right">
+          Full program released closer to the date. Sessions designed for encounter, not entertainment.
+        </p>
+      </div>
+
+      <!-- Day cards -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-5">
+
+        <!-- ── Day 1: Friday ── -->
+        <div class="relative bg-[#141414] rounded-xl p-7 overflow-hidden border border-white/[0.04]">
+          <!-- Watermark number -->
+          <div class="absolute -top-4 -right-4 text-[130px] font-bold text-[#1c1c1c] leading-none select-none pointer-events-none" aria-hidden="true">01</div>
+
+          <div class="relative">
+            <div class="text-[10px] text-[#0ff477] tracking-[0.14em] font-semibold uppercase mb-2">Friday · Day One</div>
+            <div class="text-[42px] font-bold text-white tracking-tight leading-none mb-8">03 Jul</div>
+
+            <div class="flex flex-col gap-0 divide-y divide-white/[0.06]">
+              <div class="flex items-center justify-between py-3.5">
+                <span class="text-[13px] text-white/60">Registration opens</span>
+                <span class="text-[13px] text-[#0ff477] font-semibold tabular-nums">16:30</span>
+              </div>
+              <div class="flex items-center justify-between py-3.5">
+                <span class="text-[13px] text-white/60">Doors &amp; welcome pack</span>
+                <span class="text-[13px] text-white/40 tabular-nums">17:00</span>
+              </div>
+              <div class="flex items-center justify-between py-3.5">
+                <span class="text-[13px] text-white font-semibold">Session 1 begins</span>
+                <span class="text-[13px] text-[#0ff477] font-semibold tabular-nums">18:00</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ── Day 2: Saturday ── -->
+        <div class="relative bg-[#141414] rounded-xl p-7 overflow-hidden border border-white/[0.04]">
+          <div class="absolute -top-4 -right-4 text-[130px] font-bold text-[#1c1c1c] leading-none select-none pointer-events-none" aria-hidden="true">02</div>
+
+          <div class="relative">
+            <div class="text-[10px] text-[#0ff477] tracking-[0.14em] font-semibold uppercase mb-2">Saturday · Day Two</div>
+            <div class="text-[42px] font-bold text-white tracking-tight leading-none mb-8">04 Jul</div>
+
+            <div class="flex flex-col gap-0 divide-y divide-white/[0.06]">
+              <div class="flex items-center justify-between py-3.5">
+                <span class="text-[13px] text-white/60">Morning worship</span>
+                <span class="text-[13px] text-white/30 tabular-nums">TBC</span>
+              </div>
+              <div class="flex items-center justify-between py-3.5">
+                <span class="text-[13px] text-white/60">Teaching &amp; breakouts</span>
+                <span class="text-[13px] text-white/30 tabular-nums">TBC</span>
+              </div>
+              <div class="flex items-center justify-between py-3.5">
+                <span class="text-[13px] text-white font-semibold">Evening encounter</span>
+                <span class="text-[13px] text-[#0ff477] font-semibold tabular-nums">TBC</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ── Day 3: Sunday (green accent) ── -->
+        <div class="relative bg-[#0ff477] rounded-xl p-7 overflow-hidden sm:col-span-2 lg:col-span-1">
+          <div class="absolute -top-4 -right-4 text-[130px] font-bold text-[#0de868] leading-none select-none pointer-events-none opacity-60" aria-hidden="true">03</div>
+
+          <div class="relative">
+            <div class="text-[10px] text-[#0a3a18] tracking-[0.14em] font-semibold uppercase mb-2">Sunday · Day Three</div>
+            <div class="text-[42px] font-bold text-[#0a0a0a] tracking-tight leading-none mb-8">05 Jul</div>
+
+            <div class="flex flex-col gap-0 divide-y divide-black/[0.1]">
+              <div class="flex items-center justify-between py-3.5">
+                <span class="text-[13px] text-[#0a3a18]">Closing worship</span>
+                <span class="text-[13px] text-[#0a3a18]/60 tabular-nums">TBC</span>
+              </div>
+              <div class="flex items-center justify-between py-3.5">
+                <span class="text-[13px] text-[#0a3a18]">Final teaching</span>
+                <span class="text-[13px] text-[#0a3a18]/60 tabular-nums">TBC</span>
+              </div>
+              <div class="flex items-center justify-between py-3.5">
+                <span class="text-[13px] text-[#0a0a0a] font-semibold">Sending &amp; commissioning</span>
+                <span class="text-[13px] text-[#0a0a0a] font-semibold tabular-nums">TBC</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <!-- =================== /PROGRAM =================== -->
+
+
+  <!-- ===================== GALLERY ===================== -->
+  <section id="gallery" class="bg-[#f5f2eb] py-24 md:py-32">
+    <div class="max-w-[1400px] mx-auto px-5 md:px-10">
+
+      <!-- Section header -->
+      <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4 mb-12 md:mb-14">
+        <div>
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-6 h-px bg-[#0a0a0a]"></div>
+            <span class="text-[11px] text-[#5a5a5a] tracking-[0.18em] uppercase">Moments from '25</span>
+          </div>
+          <h2 class="font-bold text-[#0a0a0a] leading-[0.97] tracking-[-0.03em]"
+              style="font-size: clamp(30px, 4vw, 50px);">
+            He met us. <em style="font-family: Georgia,'Times New Roman',serif; font-style: italic; font-weight: 400;">He's doing it again.</em>
+          </h2>
+        </div>
+        <span class="text-[12px] text-[#888] shrink-0 self-start sm:self-auto">01 / 12</span>
+      </div>
+
+      <!-- Masonry grid via CSS columns -->
+      <!-- Drop real photos named img/gallery-01.jpg … img/gallery-12.jpg -->
+      <div class="columns-2 md:columns-3 lg:columns-4 gap-3 md:gap-4 space-y-3 md:space-y-4">
+
+        <!-- 01 — tall -->
+        <div class="break-inside-avoid rounded-xl overflow-hidden"
+             style="background-image: url('img/gallery-01.jpg'); background-size: cover; background-position: center;">
+          <div class="bg-gradient-to-br from-[#1a2a1a] to-[#0a0a0a] aspect-[3/4]"></div>
+        </div>
+
+        <!-- 02 — square -->
+        <div class="break-inside-avoid rounded-xl overflow-hidden"
+             style="background-image: url('img/gallery-02.jpg'); background-size: cover; background-position: center;">
+          <div class="bg-gradient-to-br from-[#2a1a1a] to-[#0a0a0a] aspect-square"></div>
+        </div>
+
+        <!-- 03 — portrait -->
+        <div class="break-inside-avoid rounded-xl overflow-hidden"
+             style="background-image: url('img/gallery-03.jpg'); background-size: cover; background-position: center;">
+          <div class="bg-gradient-to-br from-[#1a1a2a] to-[#0a0a0a] aspect-[4/5]"></div>
+        </div>
+
+        <!-- 04 — wide landscape -->
+        <div class="break-inside-avoid rounded-xl overflow-hidden"
+             style="background-image: url('img/gallery-04.jpg'); background-size: cover; background-position: center;">
+          <div class="bg-gradient-to-br from-[#0a1a10] to-[#0a0a0a] aspect-[4/3]"></div>
+        </div>
+
+        <!-- 05 — tall -->
+        <div class="break-inside-avoid rounded-xl overflow-hidden"
+             style="background-image: url('img/gallery-05.jpg'); background-size: cover; background-position: center;">
+          <div class="bg-gradient-to-br from-[#1a2a22] to-[#0a0a0a] aspect-[3/4]"></div>
+        </div>
+
+        <!-- 06 — square -->
+        <div class="break-inside-avoid rounded-xl overflow-hidden"
+             style="background-image: url('img/gallery-06.jpg'); background-size: cover; background-position: center;">
+          <div class="bg-gradient-to-br from-[#2a1f0a] to-[#0a0a0a] aspect-square"></div>
+        </div>
+
+        <!-- 07 — portrait -->
+        <div class="break-inside-avoid rounded-xl overflow-hidden"
+             style="background-image: url('img/gallery-07.jpg'); background-size: cover; background-position: center;">
+          <div class="bg-gradient-to-br from-[#1a0a2a] to-[#0a0a0a] aspect-[4/5]"></div>
+        </div>
+
+        <!-- 08 — landscape -->
+        <div class="break-inside-avoid rounded-xl overflow-hidden"
+             style="background-image: url('img/gallery-08.jpg'); background-size: cover; background-position: center;">
+          <div class="bg-gradient-to-br from-[#0a1a1a] to-[#0a0a0a] aspect-[4/3]"></div>
+        </div>
+
+        <!-- 09 — tall -->
+        <div class="break-inside-avoid rounded-xl overflow-hidden"
+             style="background-image: url('img/gallery-09.jpg'); background-size: cover; background-position: center;">
+          <div class="bg-gradient-to-br from-[#2a1a0a] to-[#0a0a0a] aspect-[3/4]"></div>
+        </div>
+
+        <!-- 10 — square -->
+        <div class="break-inside-avoid rounded-xl overflow-hidden"
+             style="background-image: url('img/gallery-10.jpg'); background-size: cover; background-position: center;">
+          <div class="bg-gradient-to-br from-[#0f2a1a] to-[#0a0a0a] aspect-square"></div>
+        </div>
+
+        <!-- 11 — portrait -->
+        <div class="break-inside-avoid rounded-xl overflow-hidden"
+             style="background-image: url('img/gallery-11.jpg'); background-size: cover; background-position: center;">
+          <div class="bg-gradient-to-br from-[#1a1a2a] to-[#0a0a0a] aspect-[4/5]"></div>
+        </div>
+
+        <!-- 12 — landscape -->
+        <div class="break-inside-avoid rounded-xl overflow-hidden"
+             style="background-image: url('img/gallery-12.jpg'); background-size: cover; background-position: center;">
+          <div class="bg-gradient-to-br from-[#1a2a10] to-[#0a0a0a] aspect-[4/3]"></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <!-- =================== /GALLERY =================== -->
+
+
+  <!-- ===================== CTA ===================== -->
+  <section id="register" class="relative bg-[#0ff477] py-28 md:py-40 overflow-hidden text-center">
+
+    <!-- Watermark corners -->
+    <div class="absolute top-0 left-0 font-bold text-[#0de868] leading-none tracking-tighter select-none pointer-events-none opacity-50"
+         style="font-size: clamp(160px, 22vw, 320px); line-height: 0.8; margin-left: -2%; margin-top: -2%;" aria-hidden="true">TC</div>
+    <div class="absolute bottom-0 right-0 font-bold text-[#0de868] leading-none tracking-tighter select-none pointer-events-none opacity-50"
+         style="font-size: clamp(160px, 22vw, 320px); line-height: 0.8; margin-right: -2%; margin-bottom: -6%;" aria-hidden="true">YC</div>
+
+    <!-- Content -->
+    <div class="relative max-w-2xl mx-auto px-5 md:px-10">
+      <div class="text-[11px] text-[#0a3a18] tracking-[0.18em] uppercase mb-6">⸻ Your Invitation</div>
+
+      <h2 class="font-bold text-[#0a0a0a] leading-[0.96] tracking-[-0.04em] mb-5"
+          style="font-size: clamp(44px, 7vw, 80px);">
+        This is your <em style="font-family: Georgia,'Times New Roman',serif; font-style: italic; font-weight: 400;">moment</em>.
+      </h2>
+
+      <p class="text-[15px] md:text-[16px] text-[#0a3a18] leading-[1.65] max-w-md mx-auto mb-10">
+        If you're hungry for more of God — answer the call. Group discounts apply for bookings of 10 or more.
+      </p>
+
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-3">
+        <a href="https://quicket.co.za" target="_blank" rel="noopener"
+           class="inline-flex items-center gap-2.5 bg-[#0a0a0a] text-white text-[13px] font-semibold px-7 py-4 rounded-md hover:bg-[#1a1a1a] active:scale-[0.98] transition-all w-full sm:w-auto justify-center">
+          Buy ticket on Quicket
+          <i class="fa-solid fa-arrow-up-right text-[11px]"></i>
+        </a>
+        <a href="mailto:bookings@thecall.co.za"
+           class="inline-flex items-center gap-2.5 border border-[#0a0a0a]/30 text-[#0a0a0a] text-[13px] font-semibold px-7 py-4 rounded-md hover:bg-[#0a0a0a]/10 active:scale-[0.98] transition-all w-full sm:w-auto justify-center">
+          <i class="fa-solid fa-users text-[12px]"></i>
+          Group bookings
+        </a>
+      </div>
+    </div>
+  </section>
+  <!-- =================== /CTA =================== -->
+
+
+  <!-- ===================== FAQ ===================== -->
+  <section id="faq" class="bg-white py-24 md:py-32">
+    <div class="max-w-[1400px] mx-auto px-5 md:px-10">
+      <div class="grid grid-cols-1 lg:grid-cols-[1fr_2fr] gap-12 lg:gap-20">
+
+        <!-- Left: sticky header -->
+        <div class="lg:sticky lg:top-28 lg:self-start">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-6 h-px bg-[#0a0a0a]"></div>
+            <span class="text-[11px] text-[#5a5a5a] tracking-[0.18em] uppercase">FAQ</span>
+          </div>
+          <h2 class="font-bold text-[#0a0a0a] leading-[0.97] tracking-[-0.03em] mb-5"
+              style="font-size: clamp(32px, 3.5vw, 48px);">
+            Got <em style="font-family: Georgia,'Times New Roman',serif; font-style: italic; font-weight: 400;">questions</em>?
+          </h2>
+          <p class="text-[14px] text-[#555] leading-[1.65] mb-8 max-w-xs">
+            Everything you need to know about The Call 2026.
+          </p>
+
+          <!-- Contact card -->
+          <div class="bg-[#f5f2eb] rounded-xl p-5">
+            <div class="text-[10px] text-[#888] tracking-[0.12em] uppercase mb-3">Still stuck?</div>
+            <a href="mailto:bookings@thecall.co.za"
+               class="flex items-center gap-2.5 text-[13px] font-semibold text-[#0a0a0a] hover:text-[#0ff477] transition-colors">
+              <i class="fa-regular fa-envelope text-[14px]"></i>
+              bookings@thecall.co.za
+            </a>
+          </div>
+        </div>
+
+        <!-- Right: accordion -->
+        <div class="divide-y divide-[#e8e8e0]" id="faq-list">
+
+          <div class="faq-item py-5">
+            <button class="faq-trigger w-full flex items-center justify-between gap-4 text-left">
+              <span class="text-[16px] md:text-[17px] text-[#0a0a0a]">Who is it for?</span>
+              <span class="faq-circle w-7 h-7 rounded-full border border-[#ddd] flex items-center justify-center shrink-0">
+                <i class="fa-solid fa-plus text-[#999] text-[12px] faq-icon"></i>
+              </span>
+            </button>
+            <div class="faq-body pt-3 pr-10">
+              <p class="text-[14px] text-[#555] leading-[1.7]">The Call Youth Conference is for high schoolers Grades 8–12 and their Youth Leaders.</p>
+            </div>
+          </div>
+
+          <div class="faq-item py-5">
+            <button class="faq-trigger w-full flex items-center justify-between gap-4 text-left">
+              <span class="text-[16px] md:text-[17px] text-[#0a0a0a]">Do Youth Leaders need to pay?</span>
+              <span class="faq-circle w-7 h-7 rounded-full border border-[#ddd] flex items-center justify-center shrink-0">
+                <i class="fa-solid fa-plus text-[#999] text-[12px] faq-icon"></i>
+              </span>
+            </button>
+            <div class="faq-body pt-3 pr-10">
+              <p class="text-[14px] text-[#555] leading-[1.7]">Youth leaders attending with a group receive a complimentary ticket. Additional details will be confirmed on registration.</p>
+            </div>
+          </div>
+
+          <div class="faq-item py-5">
+            <button class="faq-trigger w-full flex items-center justify-between gap-4 text-left">
+              <span class="text-[16px] md:text-[17px] text-[#0a0a0a]">What does the ticket price cover?</span>
+              <span class="faq-circle w-7 h-7 rounded-full border border-[#ddd] flex items-center justify-center shrink-0">
+                <i class="fa-solid fa-plus text-[#999] text-[12px] faq-icon"></i>
+              </span>
+            </button>
+            <div class="faq-body pt-3 pr-10">
+              <p class="text-[14px] text-[#555] leading-[1.7]">Your ticket covers all three conference sessions, a welcome pack, and access to all on-site activities across the weekend.</p>
+            </div>
+          </div>
+
+          <div class="faq-item py-5">
+            <button class="faq-trigger w-full flex items-center justify-between gap-4 text-left">
+              <span class="text-[16px] md:text-[17px] text-[#0a0a0a]">What is NOT included?</span>
+              <span class="faq-circle w-7 h-7 rounded-full border border-[#ddd] flex items-center justify-center shrink-0">
+                <i class="fa-solid fa-plus text-[#999] text-[12px] faq-icon"></i>
+              </span>
+            </button>
+            <div class="faq-body pt-3 pr-10">
+              <p class="text-[14px] text-[#555] leading-[1.7]">Accommodation, transport, and meals are not included in the ticket price and must be arranged separately.</p>
+            </div>
+          </div>
+
+          <div class="faq-item py-5">
+            <button class="faq-trigger w-full flex items-center justify-between gap-4 text-left">
+              <span class="text-[16px] md:text-[17px] text-[#0a0a0a]">How do I pay for my ticket?</span>
+              <span class="faq-circle w-7 h-7 rounded-full border border-[#ddd] flex items-center justify-center shrink-0">
+                <i class="fa-solid fa-plus text-[#999] text-[12px] faq-icon"></i>
+              </span>
+            </button>
+            <div class="faq-body pt-3 pr-10">
+              <p class="text-[14px] text-[#555] leading-[1.7]">Tickets are purchased through Quicket. All major credit/debit cards and instant EFT are accepted.</p>
+            </div>
+          </div>
+
+          <div class="faq-item py-5">
+            <button class="faq-trigger w-full flex items-center justify-between gap-4 text-left">
+              <span class="text-[16px] md:text-[17px] text-[#0a0a0a]">Is there a group discount?</span>
+              <span class="faq-circle w-7 h-7 rounded-full border border-[#ddd] flex items-center justify-center shrink-0">
+                <i class="fa-solid fa-plus text-[#999] text-[12px] faq-icon"></i>
+              </span>
+            </button>
+            <div class="faq-body pt-3 pr-10">
+              <p class="text-[14px] text-[#555] leading-[1.7]">Yes — groups of 10 or more receive a discount. Email <a href="mailto:bookings@thecall.co.za" class="text-[#0a0a0a] font-semibold underline">bookings@thecall.co.za</a> to arrange.</p>
+            </div>
+          </div>
+
+          <div class="faq-item py-5">
+            <button class="faq-trigger w-full flex items-center justify-between gap-4 text-left">
+              <span class="text-[16px] md:text-[17px] text-[#0a0a0a]">How does accommodation work?</span>
+              <span class="faq-circle w-7 h-7 rounded-full border border-[#ddd] flex items-center justify-center shrink-0">
+                <i class="fa-solid fa-plus text-[#999] text-[12px] faq-icon"></i>
+              </span>
+            </button>
+            <div class="faq-body pt-3 pr-10">
+              <p class="text-[14px] text-[#555] leading-[1.7]">Accommodation is not provided by The Call. Jeffreys Bay has a wide range of options — we recommend booking early as July is peak season.</p>
+            </div>
+          </div>
+
+          <div class="faq-item py-5">
+            <button class="faq-trigger w-full flex items-center justify-between gap-4 text-left">
+              <span class="text-[16px] md:text-[17px] text-[#0a0a0a]">Will the conference be streamed?</span>
+              <span class="faq-circle w-7 h-7 rounded-full border border-[#ddd] flex items-center justify-center shrink-0">
+                <i class="fa-solid fa-plus text-[#999] text-[12px] faq-icon"></i>
+              </span>
+            </button>
+            <div class="faq-body pt-3 pr-10">
+              <p class="text-[14px] text-[#555] leading-[1.7]">Some sessions may be streamed or recorded. Follow our social channels for announcements closer to the date.</p>
+            </div>
+          </div>
+
+          <div class="faq-item py-5">
+            <button class="faq-trigger w-full flex items-center justify-between gap-4 text-left">
+              <span class="text-[16px] md:text-[17px] text-[#0a0a0a]">Statement of Faith</span>
+              <span class="faq-circle w-7 h-7 rounded-full border border-[#ddd] flex items-center justify-center shrink-0">
+                <i class="fa-solid fa-download text-[#999] text-[12px]"></i>
+              </span>
+            </button>
+            <div class="faq-body pt-3 pr-10">
+              <p class="text-[14px] text-[#555] leading-[1.7]">The Call is rooted in orthodox Christian faith. <a href="#" class="text-[#0a0a0a] font-semibold underline">Download our Statement of Faith</a> for full details.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- =================== /FAQ =================== -->
+
+
+  <!-- ===================== MERCH ===================== -->
+  <section id="merch" class="bg-[#0a0a0a] py-24 md:py-32">
+    <div class="max-w-[1400px] mx-auto px-5 md:px-10">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+
+        <!-- Left: copy -->
+        <div>
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-6 h-px bg-[#0ff477]"></div>
+            <span class="text-[11px] text-[#0ff477] tracking-[0.18em] uppercase">TCYC Merch '26</span>
+          </div>
+          <h2 class="font-bold text-white leading-[0.97] tracking-[-0.03em] mb-5"
+              style="font-size: clamp(32px, 4vw, 52px);">
+            Wear the <em style="font-family: Georgia,'Times New Roman',serif; font-style: italic; color: #0ff477; font-weight: 400;">call</em>.
+          </h2>
+          <p class="text-[14px] md:text-[15px] text-white/60 leading-[1.7] mb-8 max-w-sm">
+            Limited drops available at the conference. Unisex hoodies, tees and caps in the signature TCYC colourway.
+          </p>
+          <a href="#"
+             class="inline-flex items-center gap-2 text-[#0ff477] text-[13px] font-semibold border-b border-[#0ff477] pb-1 hover:opacity-70 transition-opacity">
+            View the drop
+            <i class="fa-solid fa-arrow-right text-[11px]"></i>
+          </a>
+        </div>
+
+        <!-- Right: product cards -->
+        <div class="grid grid-cols-3 gap-3 md:gap-4">
+
+          <!-- Hoodie -->
+          <div class="relative bg-[#141414] rounded-xl overflow-hidden group cursor-pointer"
+               style="aspect-ratio: 4/5; background-image: url('img/merch-hoodie.jpg'); background-size: cover; background-position: center;">
+            <div class="absolute inset-0 bg-[#141414]"></div>
+            <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
+            <div class="absolute top-3 right-3">
+              <i class="fa-solid fa-arrow-up-right text-white/20 text-[13px] group-hover:text-white/60 transition-colors"></i>
+            </div>
+            <div class="absolute inset-0 flex items-center justify-center">
+              <i class="fa-solid fa-shirt text-[#0ff477]/20 text-[48px] group-hover:text-[#0ff477]/35 transition-colors"></i>
+            </div>
+            <div class="absolute bottom-0 inset-x-0 p-4">
+              <div class="text-[9px] text-[#0ff477] tracking-[0.1em] mb-1">01</div>
+              <div class="text-[13px] font-semibold text-white leading-tight">Unisex Hoodie</div>
+              <div class="text-[11px] text-white/40 mt-0.5">Black · TCYC '26</div>
+            </div>
+          </div>
+
+          <!-- Tee -->
+          <div class="relative bg-[#141414] rounded-xl overflow-hidden group cursor-pointer"
+               style="aspect-ratio: 4/5; background-image: url('img/merch-tee.jpg'); background-size: cover; background-position: center;">
+            <div class="absolute inset-0 bg-[#141414]"></div>
+            <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
+            <div class="absolute top-3 right-3">
+              <i class="fa-solid fa-arrow-up-right text-white/20 text-[13px] group-hover:text-white/60 transition-colors"></i>
+            </div>
+            <div class="absolute inset-0 flex items-center justify-center">
+              <i class="fa-solid fa-shirt text-[#0ff477]/20 text-[48px] group-hover:text-[#0ff477]/35 transition-colors"></i>
+            </div>
+            <div class="absolute bottom-0 inset-x-0 p-4">
+              <div class="text-[9px] text-[#0ff477] tracking-[0.1em] mb-1">02</div>
+              <div class="text-[13px] font-semibold text-white leading-tight">Unisex Tee</div>
+              <div class="text-[11px] text-white/40 mt-0.5">Black · TCYC '26</div>
+            </div>
+          </div>
+
+          <!-- Cap -->
+          <div class="relative bg-[#141414] rounded-xl overflow-hidden group cursor-pointer"
+               style="aspect-ratio: 4/5; background-image: url('img/merch-cap.jpg'); background-size: cover; background-position: center;">
+            <div class="absolute inset-0 bg-[#141414]"></div>
+            <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
+            <div class="absolute top-3 right-3">
+              <i class="fa-solid fa-arrow-up-right text-white/20 text-[13px] group-hover:text-white/60 transition-colors"></i>
+            </div>
+            <div class="absolute inset-0 flex items-center justify-center">
+              <i class="fa-solid fa-hat-cowboy text-[#0ff477]/20 text-[48px] group-hover:text-[#0ff477]/35 transition-colors"></i>
+            </div>
+            <div class="absolute bottom-0 inset-x-0 p-4">
+              <div class="text-[9px] text-[#0ff477] tracking-[0.1em] mb-1">03</div>
+              <div class="text-[13px] font-semibold text-white leading-tight">Trucker Cap</div>
+              <div class="text-[11px] text-white/40 mt-0.5">Navy · TCYC '26</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- =================== /MERCH =================== -->
+
+
+  <!-- ===================== CLOSING BANNER ===================== -->
+  <div class="bg-[#051f12] py-20 md:py-28 text-center px-5 overflow-hidden relative">
+    <div class="absolute inset-0 flex items-center justify-between pointer-events-none select-none opacity-[0.07]" aria-hidden="true">
+      <span class="font-bold text-white leading-none" style="font-size: clamp(120px, 18vw, 260px);">TC</span>
+      <span class="font-bold text-white leading-none" style="font-size: clamp(120px, 18vw, 260px);">YC</span>
+    </div>
+    <div class="relative">
+      <em class="block text-[#0ff477] text-[18px] mb-4"
+         style="font-family: Georgia,'Times New Roman',serif; font-style: italic;">Answer the call.</em>
+      <p class="font-bold text-white leading-[0.95] tracking-[-0.04em]"
+         style="font-size: clamp(36px, 6vw, 80px);">
+        Speak, Lord. <em style="font-family: Georgia,'Times New Roman',serif; font-style: italic; font-weight: 400; color: #0ff477;">Your servant</em><br/>is listening.
+      </p>
+    </div>
+  </div>
+  <!-- =================== /CLOSING BANNER =================== -->
+
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="bg-[#0a0a0a] border-t border-white/[0.06]">
+
+    <!-- Main footer grid -->
+    <div class="max-w-[1400px] mx-auto px-5 md:px-10 pt-16 pb-10">
+      <div class="grid grid-cols-2 md:grid-cols-[2fr_1fr_1fr_1fr] gap-10 md:gap-8">
+
+        <!-- Brand column -->
+        <div class="col-span-2 md:col-span-1">
+          <img src="img/tcyc-logo.svg" alt="The Call Youth Conference" class="h-[42px] w-auto mb-4" />
+          <p class="text-[12px] text-white/50 leading-[1.7] max-w-xs mb-6">
+            A gathering for a generation marked by His Presence, sent in His Power.
+          </p>
+          <!-- Early bird badge -->
+          <div class="inline-flex items-center gap-2 bg-[#141414] px-4 py-2 rounded-md">
+            <span class="w-1.5 h-1.5 rounded-full bg-[#0ff477] shadow-[0_0_6px_#0ff477]"></span>
+            <span class="text-[11px] text-[#0ff477] font-medium">Early bird tickets open</span>
+          </div>
+        </div>
+
+        <!-- Explore -->
+        <div>
+          <div class="text-[10px] text-white tracking-[0.15em] uppercase mb-5 font-semibold">Explore</div>
+          <nav class="flex flex-col gap-3">
+            <a href="#about"    class="text-[13px] text-white/50 hover:text-white transition-colors">About</a>
+            <a href="#speakers" class="text-[13px] text-white/50 hover:text-white transition-colors">Speakers</a>
+            <a href="#program"  class="text-[13px] text-white/50 hover:text-white transition-colors">Program</a>
+            <a href="#faq"      class="text-[13px] text-white/50 hover:text-white transition-colors">FAQ</a>
+            <a href="#merch"    class="text-[13px] text-white/50 hover:text-white transition-colors">Merch</a>
+          </nav>
+        </div>
+
+        <!-- Contact -->
+        <div>
+          <div class="text-[10px] text-white tracking-[0.15em] uppercase mb-5 font-semibold">Contact</div>
+          <div class="flex flex-col gap-3 text-[13px] text-white/50 leading-[1.7]">
+            <a href="mailto:bookings@thecall.co.za" class="hover:text-white transition-colors">bookings@thecall.co.za</a>
+            <span>Mentors Country Estate<br/>Jeffreys Bay, SA</span>
+            <a href="tel:+27422931142" class="hover:text-white transition-colors">+27 42 293 1142</a>
+          </div>
+        </div>
+
+        <!-- Follow -->
+        <div>
+          <div class="text-[10px] text-white tracking-[0.15em] uppercase mb-5 font-semibold">Follow</div>
+          <div class="flex gap-2 mb-4">
+            <a href="#" aria-label="Instagram"
+               class="w-9 h-9 rounded-full border border-white/[0.12] flex items-center justify-center text-white/60 hover:border-[#0ff477] hover:text-[#0ff477] transition-all">
+              <i class="fa-brands fa-instagram text-[15px]"></i>
+            </a>
+            <a href="#" aria-label="YouTube"
+               class="w-9 h-9 rounded-full border border-white/[0.12] flex items-center justify-center text-white/60 hover:border-[#0ff477] hover:text-[#0ff477] transition-all">
+              <i class="fa-brands fa-youtube text-[15px]"></i>
+            </a>
+            <a href="#" aria-label="TikTok"
+               class="w-9 h-9 rounded-full border border-white/[0.12] flex items-center justify-center text-white/60 hover:border-[#0ff477] hover:text-[#0ff477] transition-all">
+              <i class="fa-brands fa-tiktok text-[14px]"></i>
+            </a>
+          </div>
+          <div class="text-[12px] text-white/30">@thecall.youth</div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Bottom bar -->
+    <div class="border-t border-white/[0.06]">
+      <div class="max-w-[1400px] mx-auto px-5 md:px-10 py-5 flex flex-col sm:flex-row items-center justify-between gap-3 text-[11px] text-white/25 tracking-[0.05em]">
+        <span>© 2026 THE CALL · VGY · ALL RIGHTS RESERVED</span>
+        <span>DESIGNED BY JACO · MERK + YUKON</span>
+      </div>
+    </div>
+
+  </footer>
+  <!-- =================== /FOOTER =================== -->
+
+
+  <script>
+    document.querySelectorAll('.faq-trigger').forEach(trigger => {
+      trigger.addEventListener('click', () => {
+        const item   = trigger.closest('.faq-item');
+        const isOpen = item.classList.contains('is-open');
+        document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('is-open'));
+        if (!isOpen) item.classList.add('is-open');
+      });
+    });
+  </script>
+
+
+</body>
+</html>
